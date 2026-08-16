@@ -1,0 +1,26 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "shauryu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THESHAURYA12/Library-managment-system.git"
+  },
+  "author": "Shaurya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/THESHAURYA12/Library-managment-system/issues"
+  },
+  "homepage": "https://github.com/THESHAURYA12/Library-managment-system#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
